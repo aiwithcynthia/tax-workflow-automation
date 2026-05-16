@@ -1,23 +1,19 @@
-# Tax Workflow Automation
+# Tax Workflow Automation Project
 
-This repository contains workflow automation, SOP examples, and AI-assisted process improvement projects related to payroll tax operations and compliance workflows.
+This project is a Python-based payroll tax onboarding validator designed to simulate onboarding audit workflows used in payroll tax operations.
 
-## Areas of Interest
-- Tax technology
-- AI workflow enablement
-- Payroll tax operations
-- Process automation
-- Workflow optimization
-- Python automation
+## Features
+- FEIN validation
+- Tax rate validation
+- PASS/FAIL audit logic
+- Missing field detection
+- Payroll onboarding workflow simulation
 
-## Current Projects
-- Tax onboarding audit checklist
-- Workflow documentation
-- AI-assisted SOP generation
-- Payroll tax validation concepts
+## Built With
+- Python
+- VS Code
+- Git
+- GitHub
 
-## Goals
-- Learn Python for workflow automation
-- Build AI-assisted tax process tools
-- Improve tax operations through automation
-- Develop scalable workflow documentation
+## Purpose
+This project was created to practice workflow automation concepts related to payroll tax implementation, onboarding validation, and tax operations process improvement.
